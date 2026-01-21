@@ -1,0 +1,25 @@
+<html></html>
+<body>
+    Enter Password:
+    <input type="password" id="pwd">
+    <br><br>
+
+    <button onclick="checkPassword()">Check Password</button>
+
+    <script>
+        function checkPassword() {
+            let pwd = document.getElementById("pwd").value;
+
+            if (pwd.length < 8) {
+                alert("Password must be at least 8 characters");
+            }
+            else if (!/\d/.test(pwd)) {
+                alert("Password must contain at least one number");
+            }
+            else {
+                alert("Strong password");
+            }
+        }
+    </script>
+</body>
+</html>
